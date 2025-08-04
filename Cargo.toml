@@ -1,0 +1,16 @@
+[package]
+name = "rust_metamask_api"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+axum = "0.7"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1", features = ["full"] }
+mongodb = { version = "2.8.0", features = ["tokio-runtime"] }
+jsonwebtoken = "9.2.0"
+ethers = "2.0"
+tower = "0.4"
+uuid = { version = "1", features = ["v4"] }
+dotenvy = "0.15.7"
